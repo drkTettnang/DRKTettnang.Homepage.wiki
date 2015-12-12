@@ -1,7 +1,9 @@
-# Dokumentation
+# Inhaltsverzeichnis
 
-## Redakteur
+## Dokumentation
 
-## Administrator
+### Redakteur
 
-## Entwickler
+### Administrator
+
+### Entwickler
