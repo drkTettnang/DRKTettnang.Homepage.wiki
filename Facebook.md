@@ -1,0 +1,1 @@
+Anleitung für [Langzeit Token](https://www.rocketmarketinginc.com/blog/get-never-expiring-facebook-page-access-token/).
